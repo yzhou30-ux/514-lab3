@@ -1614,26 +1614,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "SDA"
-		(exclude_from_sim no)
-		(at 186.69 44.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "a1a37cfa-3381-4a1c-a65a-48a231091385")
-	)
-	(text "SCL"
-		(exclude_from_sim no)
-		(at 186.69 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "c0fb258b-e03d-4058-91e1-8fd5d42cd11a")
-	)
 	(junction
 		(at 158.75 76.2)
 		(diameter 0)
@@ -2235,6 +2215,46 @@
 			(type default)
 		)
 		(uuid "f394f400-6689-4d77-b50d-b9592650aac3")
+	)
+	(label "SDA"
+		(at 181.61 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "167cea91-8c17-4b5d-9aff-02d5c9792723")
+	)
+	(label "SCL"
+		(at 223.52 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3aac3e6c-8a5e-4ef1-9a34-81f675fce58f")
+	)
+	(label "SDA"
+		(at 167.64 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc109ac4-a3eb-458b-a637-4347ee6fce9d")
+	)
+	(label "SCL"
+		(at 181.61 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c7d34227-7714-4e1f-9346-3c982827fa0e")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -2841,7 +2861,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Vertical_SMD_Pin1Right"
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Vertical"
 			(at 171.45 45.72 0)
 			(effects
 				(font
